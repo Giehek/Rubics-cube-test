@@ -1,3 +1,11 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
 #include <stdio.h>
 
 #define WHI 0
@@ -58,6 +66,21 @@ void printCubeState(CubeState cs) {
     printf("   %d%d%d\n",cs.cornerPieces[7][0],cs.edgePieces[10][0],cs.cornerPieces[6][0]);
     printf("   %d%d%d\n",cs.edgePieces[11][0],YEL,cs.edgePieces[9][0]);
     printf("   %d%d%d\n",cs.cornerPieces[4][0],cs.edgePieces[8][0],cs.cornerPieces[5][0]);
+}
+
+void cpyCorner(char original[3], char *copy[3]) {
+    for(int i = 0; i < 3;i++) {*copy[i] = original[i]}
+} 
+void cpyEdge(char original[2], char *copy[2]) {
+    for(int i = 0; i < 2;i++) {*copy[i] = original[i]}
+} 
+
+CubeState rotateUC(CubeState cs) {
+    char tempCor[3]; cpyCorner(cs.cornerPieces[0], &tempCor);
+    char tempEd[2]; cpyEdge(cs.edgePieces[0], &tempEd);
+    for(int i = 0; i < 4;i++) {
+        
+    }
 }
 
 int main()
